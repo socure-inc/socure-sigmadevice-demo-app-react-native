@@ -1,4 +1,3 @@
-#import "AppDelegate.h"
 #import "SceneDelegate.h"
 #import <React/RCTBundleURLProvider.h>
 #import <RCTReactNativeFactory.h>
@@ -33,27 +32,7 @@
 #endif
 
 
-  // After upgrading to ReactNative 0.88.x we should be able to remove this line
-  AppDelegate *appDelegate = (AppDelegate *)[UIApplication sharedApplication].delegate;
-
-  // Under the scene lifecycle, cold-start URLs and user activities arrive in connectionOptions rather than
-  // launchOptions. Merge them so Linking.getInitialURL() still resolves them.
-  NSMutableDictionary *launchOptions = [NSMutableDictionary dictionaryWithDictionary:appDelegate.launchOptions ?: @{}];
-  NSURL *url = connectionOptions.URLContexts.anyObject.URL;
-  if (url) {
-    launchOptions[UIApplicationLaunchOptionsURLKey] = url;
-  }
-  NSUserActivity *userActivity = connectionOptions.userActivities.anyObject;
-  if (userActivity) {
-    launchOptions[UIApplicationLaunchOptionsUserActivityDictionaryKey] = @{
-      UIApplicationLaunchOptionsUserActivityTypeKey: userActivity.activityType,
-      @"UIApplicationLaunchOptionsUserActivityKey": userActivity,
-    };
-  }
-
-  // After upgrading to ReactNative 0.88.x we should be able to replace this with the new API:
-  //[_reactNativeFactory startReactNativeWithModuleName: @"DeviceRiskReactDemoApp" inWindow: self.window]
-  [_reactNativeFactory startReactNativeWithModuleName:@"DeviceRiskReactDemoApp" inWindow: self.window launchOptions:launchOptions];
+  [_reactNativeFactory startReactNativeWithModuleName:@"DeviceRiskReactDemoApp" inWindow:self.window connectionOptions:connectionOptions];
 
   [_window makeKeyAndVisible];
 
@@ -61,19 +40,12 @@
 
 - (void) scene:(UIScene *)scene openURLContexts:(NSSet<UIOpenURLContext *> *)URLContexts
 {
-  NSURL *url = URLContexts.anyObject.URL;
-  if (url) {
-    // After upgrading to ReactNative 0.88.x we should be able to replace this with the new API:
-    //[RCTLinkingManager scene: scene openURLContexts: URLContexts];
-    [RCTLinkingManager application:[UIApplication sharedApplication] openURL:url options:@{}];
-  }
+  [RCTLinkingManager scene:scene openURLContexts:URLContexts];
 }
 
 - (void) scene:(UIScene *)scene continueUserActivity:(NSUserActivity *)userActivity
 {
-  // After upgrading to ReactNative 0.88.x we should be able to replace this with the new API:
-  //[RCTLinkingManager scene:scene continueUserActivity: userActivity];
-  [RCTLinkingManager application:[UIApplication sharedApplication] continueUserActivity:userActivity restorationHandler:^(NSArray<id<UIUserActivityRestoring>> * _Nullable restorableObjects) {}];
+  [RCTLinkingManager scene:scene continueUserActivity:userActivity];
 }
 
 - (NSURL *)bundleURL
