@@ -1,6 +1,6 @@
 #import <UIKit/UIKit.h>
-#import <RCTAppDependencyProvider.h>
-#import <RCTDefaultReactNativeFactoryDelegate.h>
+#import <ReactAppDependencyProvider/RCTAppDependencyProvider.h>
+#import <React/RCTDefaultReactNativeFactoryDelegate.h>
 
 @interface SceneDelegate : RCTDefaultReactNativeFactoryDelegate <UIWindowSceneDelegate>
 

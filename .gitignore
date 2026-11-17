@@ -40,13 +40,6 @@ android.iml
 .kotlin/
 .cxx/
 
-# Cocoapods
-#
-**/Pods
-
-# Ruby / Bundler (CocoaPods installed via `bundle exec pod install`)
-vendor/bundle
-
 # node.js
 #
 node_modules/

@@ -1,6 +1,6 @@
 #import "SceneDelegate.h"
 #import <React/RCTBundleURLProvider.h>
-#import <RCTReactNativeFactory.h>
+#import <React/RCTReactNativeFactory.h>
 #import <React/RCTLinkingManager.h>
 #import <React/RCTDevMenu.h>
 

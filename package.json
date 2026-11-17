@@ -7,12 +7,13 @@
     "ios": "react-native run-ios",
     "start": "react-native start",
     "test": "jest",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "postinstall": "patch-package"
   },
   "dependencies": {
     "@react-navigation/native": "^7.5.0",
     "@react-navigation/native-stack": "^7.20.0",
-    "@socure-inc/react-native-device-risk": "4.12.1",
+    "@socure-inc/react-native-device-risk": "git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#cebe77c1537d6e60a2a2ff3835d85df3a0ebecee",
     "react": "19.3.0",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "^5.5.2",
@@ -23,9 +24,9 @@
     "@babel/core": "^7.25.2",
     "@babel/preset-env": "^7.25.3",
     "@babel/runtime": "^7.25.0",
-    "@react-native-community/cli": "20.2.0",
-    "@react-native-community/cli-platform-android": "20.2.0",
-    "@react-native-community/cli-platform-ios": "20.2.0",
+    "@react-native-community/cli": "21.0.0",
+    "@react-native-community/cli-platform-android": "21.0.0",
+    "@react-native-community/cli-platform-ios": "21.0.0",
     "@react-native/babel-preset": "0.88.1",
     "@react-native/eslint-config": "0.88.1",
     "@react-native/metro-config": "0.88.1",
@@ -36,6 +37,7 @@
     "babel-jest": "^29.6.3",
     "eslint": "^8.19.0",
     "jest": "^29.6.3",
+    "patch-package": "8.0.1",
     "prettier": "2.8.8",
     "typescript": "^6.0.3"
   },
