@@ -8,7 +8,8 @@
     "start": "react-native start",
     "test": "jest",
     "lint": "eslint .",
-    "postinstall": "patch-package"
+    "postinstall": "patch-package",
+    "patch:screens": "patch-package react-native-screens --exclude '(^|/)(\\.swiftpm|\\.DS_Store|android/build|android/\\.cxx)(/|$)|package\\.json$'"
   },
   "dependencies": {
     "@react-navigation/native": "^7.5.0",
