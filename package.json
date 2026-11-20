@@ -14,7 +14,7 @@
   "dependencies": {
     "@react-navigation/native": "^7.5.0",
     "@react-navigation/native-stack": "^7.20.0",
-    "@socure-inc/react-native-device-risk": "git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#cebe77c1537d6e60a2a2ff3835d85df3a0ebecee",
+    "@socure-inc/react-native-device-risk": "git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#e20cf9aa9941de0739bc0ad89b77d282239a3f84",
     "react": "19.3.0",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "^5.5.2",

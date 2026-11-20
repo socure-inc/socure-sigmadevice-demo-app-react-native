@@ -1907,9 +1907,9 @@
   dependencies:
     "@sinonjs/commons" "^3.0.0"
 
-"@socure-inc/react-native-device-risk@git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#cebe77c1537d6e60a2a2ff3835d85df3a0ebecee":
+"@socure-inc/react-native-device-risk@git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#e20cf9aa9941de0739bc0ad89b77d282239a3f84":
   version "4.13.0"
-  resolved "git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#cebe77c1537d6e60a2a2ff3835d85df3a0ebecee"
+  resolved "git+https://socure.ghe.com/commercial/digital-intelligence-socure-sigmadevice-wrapper-react-native.git#e20cf9aa9941de0739bc0ad89b77d282239a3f84"
 
 "@svgr/babel-plugin-add-jsx-attribute@8.0.0":
   version "8.0.0"
