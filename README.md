@@ -58,4 +58,4 @@ react-native run-android
 **Note:** This project requires Java 17 for Android builds. Make sure to set the JAVA_HOME environment variable accordingly.
 
 ## Configuration and usage
-For instructions on how to configure the SDK, see the [React Native documentation](https://developer.socure.com/docs/sdks/digital-intelligence/react-native-wrapper) on DevHub.
+For instructions on how to configure the SDK, see the [React Native documentation](https://help.socure.com/riskos/docs/digital-intelligence-react-native-wrapper) for RiskOS.
