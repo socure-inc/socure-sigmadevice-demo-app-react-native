@@ -18,7 +18,6 @@ Make sure you have following components installed
 
 ```
 yarn install
-bundle install
 ```
 
 ### SDK key
@@ -27,10 +26,14 @@ Update the `sdkKey` value in the `SDKConfig` object in `config.ts`.
 ### Platform
 #### iOS
 
+The iOS project uses Swift Package Manager (no CocoaPods). Generate the SPM packages, then build and run:
+
 ```
-cd ios && bundle exec pod install && cd ..
+npx react-native spm
 react-native run-ios
 ```
+
+To build from Xcode, open `ios/DeviceRiskReactDemoApp.xcodeproj` (there is no `.xcworkspace`). Re-run `npx react-native spm` after adding or upgrading native dependencies.
 
 #### Android
 ```

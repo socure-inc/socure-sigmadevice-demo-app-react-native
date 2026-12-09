@@ -38,13 +38,7 @@ ios/.xcode.env.local
 local.properties
 android.iml
 .kotlin/
-
-# Cocoapods
-#
-**/Pods
-
-# Ruby / Bundler (CocoaPods installed via `bundle exec pod install`)
-vendor/bundle
+.cxx/
 
 # node.js
 #

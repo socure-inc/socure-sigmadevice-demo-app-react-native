@@ -5,8 +5,6 @@
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-  self.launchOptions = launchOptions;
-
   return YES;
 }
 
